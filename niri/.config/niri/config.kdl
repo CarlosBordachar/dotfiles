@@ -122,7 +122,7 @@ output "HDMI-A-1" {
 // https://yalter.github.io/niri/Configuration:-Layout
 layout {
     // Set gaps around windows in logical pixels.
-    gaps 16
+    gaps 10
 
     // When to center a column when changing focus, options are:
     // - "never", default behavior, focusing an off-screen column will keep at the left
@@ -288,6 +288,7 @@ spawn-at-startup "waybar"
 
 // To run a shell command (with variables, pipes, etc.), use spawn-sh-at-startup:
 // spawn-sh-at-startup "qs -c ~/source/qs/MyAwesomeShell"
+spawn-sh-at-startup "swaybg -i ~/Wallpapers/default-wallpaper.jpg"
 
 hotkey-overlay {
     // Uncomment this line to disable the "Important Hotkeys" pop-up at startup.
@@ -681,6 +682,10 @@ cursor {
 
     hide-when-typing
     hide-after-inactive-ms 30000
+}
+
+overview {
+    backdrop-color "#181926"
 }
 
 include "./noctalia.kdl"
