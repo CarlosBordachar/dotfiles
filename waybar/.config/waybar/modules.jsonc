@@ -31,6 +31,7 @@
         "separate-outputs": true,
         "on-scroll-up": "niri msg action focus-column-left",
         "on-scroll-down": "niri msg action focus-column-right",
+        "on-click-middle": "niri msg action close-window"
     },
 
     //
