@@ -6,7 +6,7 @@
     font-family: "CommitMono Nerd Font Propo", "Hack Nerd Font Propo", monospace;
     font-weight: 600;
     font-size: 14px;
-    min-height: 0;
+    min-height: 1.2em;
     transition: all 0.1s ease;
 }
 
