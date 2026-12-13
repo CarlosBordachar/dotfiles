@@ -151,7 +151,7 @@
         "format-icons": [ "󰃞", "󰃟", "󰃠" ],
         "on-scroll-down": "brightnessctl -c backlight set 5%-",
         "on-scroll-up": "brightnessctl -c backlight set 5%+",
-        "min-length": 6
+        "min-length": 5
     },
     "pulseaudio": {
         "format": "{icon} {volume}%",
