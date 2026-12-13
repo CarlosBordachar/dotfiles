@@ -41,7 +41,7 @@ vim.api.nvim_create_autocmd("FileType", {
 vim.api.nvim_create_autocmd("FileType", {
    pattern = { "gitcommit" },
    callback = function()
-      vim.opt_local.colorcolumn = { 50, 72 }
+      vim.opt_local.colorcolumn = { "50", "72" }
       vim.opt_local.textwidth = 72
       --vim.opt_local.formatoptions:append("t") -- auto-wrap by textwidth
    end,
