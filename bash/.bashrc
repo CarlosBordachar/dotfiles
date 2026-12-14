@@ -16,8 +16,8 @@ HISTCONTROL=ignoreboth
 shopt -s histappend
 
 # for setting history length see HISTSIZE and HISTFILESIZE in bash(1)
-HISTSIZE=1000
-HISTFILESIZE=2000
+HISTSIZE=10000
+HISTFILESIZE=200000
 
 # check the window size after each command and, if necessary,
 # update the values of LINES and COLUMNS.
@@ -112,6 +112,8 @@ if ! shopt -oq posix; then
   fi
 fi
 
+# ignore commands to save in history
+HISTIGNORE="ll:history:exit:git st:git lg:git lg[aft]"
 
 # launch starship
 eval "$(starship init bash)"
