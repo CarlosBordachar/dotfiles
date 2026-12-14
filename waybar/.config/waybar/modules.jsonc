@@ -7,8 +7,9 @@
     },
     "niri/workspaces": {
         "all-outputs": false,
-        "hide-empty": true,
         "format": "{value}",
+        "on-scroll-up": "niri msg action focus-workspace-up",
+        "on-scroll-down": "niri msg action focus-workspace-down",
     },
     "mpris": {
         "format": "{player_icon} {dynamic}",
@@ -24,7 +25,7 @@
         // "ignored-players": ["firefox"]
     },
     "niri/window": {
-        "format": "{title}",
+        "format": "{title} [{app_id}]",
         "max-length": 70,
         "icon": true,
         "icon-size": 16,
