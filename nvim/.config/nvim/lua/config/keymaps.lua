@@ -17,7 +17,7 @@ vim.g.maplocalleader = " "  -- space
 -- Enter Command Mode
 map("n", "<leader><leader>", ":", { desc = "Enter Command Mode" })
 
--- Turn Off Search Matches with Doucle <Esc>
+-- Turn Off Search Matches with Double <Esc>
 map("n", "<Esc><Esc>", "<Esc>:nohlsearch<CR>", { desc = "Turn Off Search Matches" })
 
 -- Move Lines (from LazyVim)
@@ -67,3 +67,5 @@ map("v", "s'", "<esc>`>a'<esc>`<i'<esc>", { desc = "Surround with '' in visual m
 map("v", 's"', '<esc>`>a"<esc>`<i"<esc>', { desc = 'Surround with "" in visual mode' })
 map("v", "s<", "<esc>`>a><esc>`<i<<esc>", { desc = "Surround with <> in visual mode" })
 
+-- Exit TERMINAL mode
+map("t", "<Esc>", "<C-\\><C-n>", { desc = "Exiter TERMINAL Mode" })
