@@ -1,0 +1,59 @@
+font=Hack
+font-size=18
+ignore-empty-password
+show-failed-attempts
+hide-keyboard-layout
+disable-caps-lock-text
+
+# Background
+color=24273a
+
+# When deleting, backspace
+bs-hl-color=f4dbd6
+caps-lock-bs-hl-color=f4dbd6
+
+# Pressing keys
+key-hl-color=b7bdf8
+caps-lock-key-hl-color=b7bdf8
+
+indicator-radius=62
+indicator-thickness=10
+indicator-caps-lock
+
+# Keyboard layout (hidden)
+layout-bg-color=00000000
+layout-border-color=00000000
+layout-text-color=b7bdf8
+
+#when normal pressing
+#when cleaned input
+#when capslock activated
+#when verifing pass
+#when wrong pass
+
+inside-color=24273a
+inside-clear-color=24273a
+inside-caps-lock-color=24273a
+inside-ver-color=24273a
+inside-wrong-color=24273a
+
+line-color=00000000
+line-clear-color=00000000
+line-caps-lock-color=00000000
+line-ver-color=00000000
+line-wrong-color=00000000
+
+ring-color=363a4f
+ring-clear-color=f4dbd6
+ring-caps-lock-color=f5a97f
+ring-ver-color=b7bdf8
+ring-wrong-color=ee99a0
+
+separator-color=00000000
+
+text-color=b7bdf8
+text-clear-color=f4dbd6
+text-caps-lock-color=f5a97f
+text-ver-color=b7bdf8
+text-wrong-color=ee99a0
+
