@@ -1,10 +1,29 @@
 // ---------- Theme ----------
 
+// Colors can be set in a variety of ways:
+// - CSS named colors: "red"
+// - RGB hex: "#rgb", "#rgba", "#rrggbb", "#rrggbbaa"
+// - CSS-like notation: "rgb(255, 127, 0)", rgba(), hsl() and a few others.
+
+// Gradients
+// They take precedence over solid colors.
+// Relative to the entire view of the workspace,
+// rather than relative to just the window itself. `relative-to="workspace-view"`
+//active-gradient from="#80c8ff" to="#c7ff7f" angle=45
+//inactive-gradient from="#505050" to="#808080" angle=45 relative-to="workspace-view"
+
+// Gradients can use a few different interpolation color spaces.
+// e.g.: this is a pastel rainbow gradient via `in="oklch longer hue"`, `in="srgb-linear"`
+//active-gradient from="#e5989b" to="#ffb4a2" angle=45 relative-to="workspace-view" in="oklch longer hue"
+
 layout {
 
     focus-ring {
+        // On active monitor.
         active-color   "#ad8ee6" // dark mauve
+        // On inactive monitors.
         inactive-color "#fab387" // peach
+        // On windows that request attention.
         urgent-color   "#f38ba8" // red
     }
 
@@ -12,6 +31,9 @@ layout {
         active-color   "#ad8ee6" // dark mauve
         inactive-color "#585b70" // surface2
         urgent-color   "#f38ba8" // red
+
+        // override active-color. From "dark mauve" to "lavender"
+        active-gradient from="#ad8ee6" to="#b7bdf8" angle=45
     }
 
     shadow {
@@ -19,13 +41,16 @@ layout {
     }
 
     tab-indicator {
-        active-color   "#ad8ee6" // dark mauve
-        inactive-color "#f5a97f" // peach
+        active-color   "#ad8ee6f0" // dark mauve
+        inactive-color "#f5a97fc0" // peach
         urgent-color   "#f38ba8" // red
     }
 
     insert-hint {
         color "#ad8ee680" // dark mauve
+
+        // override color. From "dark mauve" to "lavender"
+        gradient from="#ad8ee680" to="#b7bdf880" angle=45
     }
 }
 

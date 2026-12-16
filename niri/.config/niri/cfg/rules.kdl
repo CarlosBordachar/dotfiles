@@ -14,18 +14,30 @@ window-rule {
     default-column-width {}
 }
 
-// Open the Firefox picture-in-picture player as floating by default.
+// Maximize Firefox by default.
 window-rule {
-    // This app-id regular expression will work for both:
-    // - host Firefox (app-id is "firefox")
-    // - Flatpak Firefox (app-id is "org.mozilla.firefox")
-    match app-id=r#"firefox$"# title="^Picture-in-Picture$"
-    open-floating true
+    match app-id="firefox(-esr)?$"
+
+    open-maximized true
 }
 
-// Example: block out two password managers from screen capture.
-// (This example rule is commented out with a "/-" in front.)
-/-window-rule {
+// Open the Firefox picture-in-picture player as floating by default.
+window-rule {
+    // This app-id regular expression will work for all:
+    // - host Firefox (app-id is "firefox")
+    // - host Firefox-ESR (app-id is "firefox-esr")
+    // - Flatpak Firefox (app-id is "org.mozilla.firefox")
+    // - Flatpak Firefox-ESR (app-id is "org.mozilla.firefox-esr")
+    match app-id=r#"firefox(-esr)?$"# title="^Picture-in-Picture$"
+
+    open-floating true
+    default-column-width { proportion 0.33; }
+    default-window-height { fixed 350; }
+    default-floating-position x=36 y=12 relative-to="bottom-right"
+}
+
+// Block out two password managers from screen capture.
+window-rule {
     match app-id=r#"^org\.keepassxc\.KeePassXC$"#
     match app-id=r#"^org\.gnome\.World\.Secrets$"#
 
@@ -35,17 +47,17 @@ window-rule {
     // block-out-from "screencast"
 }
 
+// Floating Terminal (Mod+Shift+RETURN)
 window-rule {
     match title="^FloatingTerminal$"
+
     open-floating true
     default-column-width { proportion 0.5; }
     default-window-height { fixed 550; }
 }
 
-// Example: enable rounded corners for all windows.
-// (This example rule is commented out with a "/-" in front.)
+// Enable rounded corners for all windows.
 window-rule {
     geometry-corner-radius 8
     clip-to-geometry true
 }
-

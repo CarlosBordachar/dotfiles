@@ -38,9 +38,25 @@
     position x=1280 y=0
 }
 
+// Left monitor. Vertical
 output "VGA-1" {
+    position x=0 y=0
+
+    // Rotate.
+    //transform "90"
+
+    // Open window at max width.
+    //layout {
+    //    default-column-width { proportion 1.0; }
+    //}
 }
 
+// Right monitor. Horizontal
 output "HDMI-A-1" {
     focus-at-startup
+
+    // Position x=1080, prepared for when left monitor is vertical.
+    position x=1080 y=0
+
+    hot-corners { bottom-right; }
 }
