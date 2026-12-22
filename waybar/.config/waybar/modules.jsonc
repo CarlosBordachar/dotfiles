@@ -33,7 +33,8 @@
         "on-scroll-up": "niri msg action focus-column-left",
         "on-scroll-down": "niri msg action focus-column-right",
         "on-click": "niri msg action center-column",
-        "on-click-middle": "niri msg action close-window"
+        "on-click-middle": "niri msg action close-window",
+        "on-click-right": "niri msg action maximize-column"
     },
 
     //
