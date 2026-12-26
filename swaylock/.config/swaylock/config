@@ -5,8 +5,9 @@ show-failed-attempts
 hide-keyboard-layout
 disable-caps-lock-text
 
-# Background
-color=24273a
+# Background: crust
+#color=24273a
+color=1e2030
 
 # When deleting, backspace
 bs-hl-color=f4dbd6

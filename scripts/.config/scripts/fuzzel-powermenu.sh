@@ -24,7 +24,7 @@ $SHUTDOWN" | fuzzel --dmenu -l 8 -p "Power Menu: ")"
 
 case $SELECTION in
     $LOCK)
-        swaylock;;
+        loginctl lock-session;;
     $LOGOUT)
         niri msg action quit;;
     $MONITOR)

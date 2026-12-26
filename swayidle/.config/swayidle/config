@@ -1,0 +1,7 @@
+# Idle timeout
+timeout 300 'niri msg action power-off-monitors'
+timeout 305 'loginctl lock-session'
+before-sleep 'loginctl lock-session'
+
+# Lock on logind signal (e.g. loginctl lock-session)
+lock 'swaylock --daemonize'

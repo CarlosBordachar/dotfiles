@@ -24,7 +24,7 @@ binds {
 
     Mod+SPACE            hotkey-overlay-title="Open App Launcher: <tt>fuzzel</tt>" { spawn "fuzzel"; }
     Mod+D                hotkey-overlay-title="Open App Launcher: <tt>fuzzel</tt>" { spawn "fuzzel"; }
-    Mod+B                hotkey-overlay-title="Open Browser: <tt>Firefox</tt>" { spawn "firefox-esr"; }
+    Mod+B                hotkey-overlay-title="Open Browser: <tt>Firefox</tt>" { spawn "firefox-esr" "--private-window"; }
     Mod+E                hotkey-overlay-title="Open File Manager" { spawn "nautilus"; }
     Mod+Alt+Semicolon    hotkey-overlay-title="Lock Screen" allow-when-locked=true { spawn "swaylock" "--daemonize"; }
 
