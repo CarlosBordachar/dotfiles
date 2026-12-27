@@ -33,8 +33,9 @@
 
 [delta]
 	features = catppuccin-macchiato
-	side-by-side = true
+	side-by-side = hunk,80
 	navigate = true  # use n and N to move between diff sections
+    line-numbers = true
 
 [alias]
     st = status

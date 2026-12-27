@@ -1,0 +1,38 @@
+# https://github.com/jesseduffield/lazygit/blob/master/docs/Config.md
+
+gui:
+  showCommandLog: true
+  colorScheme: dark
+  sidePanelWidth: 0.3
+  shrinkSidePanelsToContent: true
+  separateStagedAndUnstagedFiles: false
+
+git:
+  diffRenderers:
+    - command: delta --{{colorScheme}} --paging=never --hyperlinks --hyperlinks-file-link-format="lazygit-edit://{path}:{line}"
+      name: delta
+    - type: rawGit
+      args: [--color-words]
+      name: color-words
+    - type: extDiff
+      name: color-lines
+
+  branchLogs:
+    # Cycle through them with | and \
+    - customLogCommand: git lg --color=always {{branchName}} --
+      wrapLines: false
+    - customLogCommand: git lgt --color=always {{branchName}} --
+      wrapLines: false
+
+  autoFetch: false # Refresh from remote
+  autoRefresh: true # Refresh from changed files locally
+  autoDetectExternalChanges: false # Refresh from changes files locally in background (e.g. changes by Claude Code)
+
+refresher:
+  #fetchInterval: 600
+  refreshInterval: 15
+  #externalChangeCheckInterval: 60
+
+update:
+  days: 0 # No check for lazygit updates
+
